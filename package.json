@@ -1,0 +1,8 @@
+{
+  "name": "printscale",
+  "version": "1.0.0",
+  "description": "Scale images to real-world dimensions and split into printable tiles",
+  "main": "main.js",
+  "author": "PrintScale",
+  "license": "MIT"
+}
